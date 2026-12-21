@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Una estrella groga de 5 puntes -->
+    <path
+        android:fillColor="#FFC107"
+        android:strokeColor="#E65100"
+        android:strokeWidth="2"
+        android:pathData="M50.0,4.0 L61.8,35.8 L95.7,37.2 L69.0,58.2 L78.2,90.8 L50.0,72.0 L21.8,90.8 L31.0,58.2 L4.3,37.2 L38.2,35.8 Z" />
+</vector>
